@@ -1,0 +1,14 @@
+2026-06-06 10:07:41 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:46 - 初始化SelfLife-Agent调度器...
+2026-06-06 10:07:41 - SelfLife-Agent.agent_core.agent_scheduler - WARNING - agent_scheduler:49 - 配置验证未通过，部分功能可能受限
+2026-06-06 10:07:41 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:53 - 用户画像已构建
+2026-06-06 10:07:41 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:57 - 每日计划已生成
+2026-06-06 10:07:41 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:112 - 调度器已启动(前台模式)
+2026-06-06 10:11:32 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:46 - 初始化SelfLife-Agent调度器...
+2026-06-06 10:11:32 - SelfLife-Agent.agent_core.agent_scheduler - WARNING - agent_scheduler:49 - 配置验证未通过，部分功能可能受限
+2026-06-06 10:11:32 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:53 - 用户画像已构建
+2026-06-06 10:11:32 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:57 - 每日计划已生成
+2026-06-06 10:11:32 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:112 - 调度器已启动(前台模式)
+2026-06-06 10:12:35 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:124 - 正在停止调度器...
+2026-06-06 10:12:35 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:124 - 正在停止调度器...
+2026-06-06 10:12:35 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:129 - 调度器已停止
+2026-06-06 10:12:35 - SelfLife-Agent.agent_core.agent_scheduler - INFO - agent_scheduler:129 - 调度器已停止

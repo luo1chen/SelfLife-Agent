@@ -1,0 +1,28 @@
+# SelfLife-Agent 依赖清单
+
+# LLM 接口
+openai==1.30.0
+
+# 向量存储
+chromadb==0.5.0
+faiss-cpu
+
+# 数据处理
+pandas
+
+# 配置管理
+python-dotenv
+
+# API服务
+fastapi==0.115.0
+uvicorn==0.31.0
+
+# CLI工具
+typer==0.12.0
+
+# 类型检查
+mypy
+
+# 测试
+pytest
+pytest-asyncio
